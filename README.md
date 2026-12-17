@@ -26,6 +26,8 @@ class Developer:
 | [**pastel-palette**](https://github.com/soburovaSevinch/pastel-palette) | Turns one colour into a soft palette, checks text contrast, and exports CSS or SVG |
 | [**ai-assistant-backend**](https://github.com/soburovaSevinch/ai-assistant-backend) | API for an AI assistant platform with a knowledge base, tools and a Telegram bot (Java, Spring Boot) |
 | [**ai-assistant-frontend**](https://github.com/soburovaSevinch/ai-assistant-frontend) | Admin panel and embeddable chat widget for the assistant (TypeScript, Angular) |
+| [**ai-online-menu-backend**](https://github.com/soburovaSevinch/ai-online-menu-backend) | API for cafe and restaurant menus with an AI assistant, discounts and billing (Java, Spring Boot) |
+| [**ai-online-menu-frontend**](https://github.com/soburovaSevinch/ai-online-menu-frontend) | Admin panel for cafe owners and the public menu their guests see (TypeScript, Angular) |
 
 ### 🎀 Tools in these projects
 
