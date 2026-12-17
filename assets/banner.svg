@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Sevinch Soburova, Python developer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b1a3d"/>
+      <stop offset="1" stop-color="#5c2a55"/>
+    </linearGradient>
+    <g id="flower">
+      <g fill="#f7a8c9">
+        <ellipse cy="-15" rx="9" ry="14"/>
+        <ellipse cy="-15" rx="9" ry="14" transform="rotate(72)"/>
+        <ellipse cy="-15" rx="9" ry="14" transform="rotate(144)"/>
+        <ellipse cy="-15" rx="9" ry="14" transform="rotate(216)"/>
+        <ellipse cy="-15" rx="9" ry="14" transform="rotate(288)"/>
+      </g>
+      <circle r="7" fill="#ffe3a3"/>
+    </g>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 19px; }
+    .sans { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+    .sway { animation: sway 6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes sway { from { transform: rotate(-12deg); } to { transform: rotate(12deg); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .sway, .cursor { animation: none; } }
+  </style>
+  <rect width="1200" height="340" rx="24" fill="url(#sky)"/>
+
+  <text x="70" y="155" class="sans" font-size="60" font-weight="700" fill="#fff4fa">Sevinch Soburova</text>
+  <text x="72" y="205" class="sans" font-size="28" fill="#f7a8c9">Python developer</text>
+  <text x="72" y="248" class="sans" font-size="20" fill="#d9c3dc">Clean code, readable names, small functions.</text>
+
+  <g transform="translate(700 62)">
+    <rect width="430" height="216" rx="16" fill="#1d1129" stroke="#8a5a8c"/>
+    <circle cx="26" cy="25" r="6" fill="#f7a8c9"/>
+    <circle cx="47" cy="25" r="6" fill="#ffe3a3"/>
+    <circle cx="68" cy="25" r="6" fill="#a9e0c9"/>
+    <g class="mono" fill="#fff4fa" xml:space="preserve">
+      <text x="26" y="76"><tspan fill="#f7a8c9">def</tspan> <tspan fill="#ffe3a3">bloom</tspan>(idea: str) -&gt; str:</text>
+      <text x="68" y="108"><tspan fill="#f7a8c9">return</tspan> <tspan fill="#a9e0c9">f"{idea} in bloom"</tspan></text>
+      <text x="26" y="156"><tspan fill="#b79bbd">&gt;&gt;&gt;</tspan> bloom(<tspan fill="#a9e0c9">"clean code"</tspan>)</text>
+      <text x="26" y="188" fill="#a9e0c9">'clean code in bloom'</text>
+    </g>
+    <rect class="cursor" x="262" y="172" width="10" height="20" fill="#f7a8c9"/>
+  </g>
+
+  <g transform="translate(1136 284) scale(1.25)"><use href="#flower" class="sway"/></g>
+  <g transform="translate(1082 300) scale(.8)"><use href="#flower" class="sway"/></g>
+  <g transform="translate(90 70) scale(.9)"><use href="#flower" class="sway"/></g>
+</svg>
